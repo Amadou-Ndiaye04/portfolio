@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amadou Ndiaye - Portfolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Style personnalisé (optionnel) -->
+    <style>
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans leading-normal tracking-normal">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-blue-600">AM.Ndiaye</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-600 hover:text-blue-600 transition">Accueil</a>
+                    <a href="#apropos" class="text-gray-600 hover:text-blue-600 transition">À propos</a>
+                    <a href="#formation" class="text-gray-600 hover:text-blue-600 transition">Formation</a>
+                    <a href="#experiences" class="text-gray-600 hover:text-blue-600 transition">Expériences</a>
+                    <a href="#competences" class="text-gray-600 hover:text-blue-600 transition">Compétences</a>
+                    <a href="#projets" class="text-gray-600 hover:text-blue-600 transition">Projets</a>
+                </div>
+                <button id="menu-btn" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4">
+            <a href="#accueil" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">Accueil</a>
+            <a href="#apropos" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">À propos</a>
+            <a href="#formation" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">Formation</a>
+            <a href="#experiences" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">Expériences</a>
+            <a href="#competences" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">Compétences</a>
+            <a href="#projets" class="block py-2 px-4 text-gray-600 hover:bg-gray-100">Projets</a>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="pt-24 pb-16 bg-gradient-to-r from-blue-50 to-indigo-50">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-xl text-gray-600 mb-2">Bonjour, je suis</p>
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-4">AMADOU NDIAYE</h1>
+            <h2 class="text-3xl md:text-4xl text-blue-600 font-semibold mb-6">Développeur Web Full-Stack</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Passionné par la création d'applications web modernes, performantes et centrées utilisateur
+            </p>
+            <a href="#contact" class="inline-block mt-8 px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition transform hover:scale-105">
+                Me contacter
+            </a>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">À propos de moi</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <div class="w-64 h-64 bg-gray-300 rounded-full mx-auto overflow-hidden border-4 border-blue-600">
+                        <!-- Ajoutez votre photo ici -->
+                        <img src="WhatsApp Image 2026-02-19 at 00.45.23.jpeg" alt="Amadou Ndiaye" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-2/3 text-lg text-gray-700 space-y-4">
+                    <p>
+                        Développeur web full-stack passionné par la création de solutions numériques innovantes. 
+                        Fort d'une formation en génie informatique, je maîtrise aussi bien le front-end que le back-end, 
+                        ce qui me permet de concevoir des applications complètes et cohérentes.
+                    </p>
+                    <p>
+                        Ce qui me motive : transformer des idées en produits concrets, optimiser les performances 
+                        et créer des expériences utilisateur intuitives. Curieux et rigoureux, je suis toujours 
+                        à l'affût des nouvelles technologies pour améliorer mes réalisations.
+                    </p>
+                    <p>
+                        Mon objectif : concevoir des solutions digitales utiles, esthétiques et performantes 
+                        qui répondent vraiment aux besoins des utilisateurs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formation -->
+    <section id="formation" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Formation</h2>
+            <div class="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 hover-scale">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Génie Informatique</h3>
+                <p class="text-blue-600 mb-4">Université Professionnelle | 2024 - 2026</p>
+                <ul class="space-y-2 text-gray-700">
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-blue-600 mr-3"></i>
+                        Développement Front-End et Back-End
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-blue-600 mr-3"></i>
+                        Bases de données et modélisation
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-blue-600 mr-3"></i>
+                        Programmation orientée objet
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-blue-600 mr-3"></i>
+                        Réseaux informatiques
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-blue-600 mr-3"></i>
+                        Génie logiciel et méthodologies agiles
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Expériences -->
+    <section id="experiences" class="py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Expériences Professionnelles</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Développeur Web Stagiaire</h3>
+                    <p class="text-blue-600 mb-3">Entreprise TGI | 2025</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Développement d'interfaces web modernes et responsives
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Connexion aux bases de données et API REST
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Participation aux projets d'équipe en méthodologie agile
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Projet Personnel Full Stack</h3>
+                    <p class="text-blue-600 mb-3">Application de gestion | 2026</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Création d'une application web dynamique de A à Z
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Développement front-end avec React et Tailwind CSS
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-blue-600 mr-2 mt-1"></i>
+                            Back-end Node.js avec base de données MySQL
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Mes Compétences</h2>
+            <p class="text-center text-gray-600 mb-12 text-lg">● MON PROFIL TECHNIQUE</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4" id="skills-container">
+                <!-- Les compétences seront chargées dynamiquement via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Mes Projets</h2>
+            <div class="grid md:grid-cols-2 gap-8" id="projects-container">
+                <!-- Les projets seront chargés dynamiquement via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8">ENTRER EN CONTACT</h2>
+            <p class="text-xl mb-8">Vous avez un projet ? Discutons-en !</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-3xl hover:text-gray-200 transition transform hover:scale-110">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="text-3xl hover:text-gray-200 transition transform hover:scale-110">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="text-3xl hover:text-gray-200 transition transform hover:scale-110">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+            <a href="mailto:ballasigua@email.com" class="inline-block px-8 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition transform hover:scale-105">
+                ballasigua@email.com
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p>&copy; 2026 Amadou Ndiaye. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
